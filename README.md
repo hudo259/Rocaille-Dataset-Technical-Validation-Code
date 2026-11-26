@@ -184,4 +184,16 @@ normalization.
 Look at the `convnextv2_` and `swinv2_` prefixed running scripts in the directory `running_scripts` to see the evaluation parameters and how the evaluation script is called in detail.
 
 # Citation:
-[TODO]
+```bibtex
+@article{hudcovic2026multimodal,
+  title={A multimodal dataset of 18th-century prints for segmentation and analysis of rocaille ornaments},
+  author={Hudcovic, Thomas and R{\"o}ckl, Ines and Jachmann, Julian and Zachmann, Gabriel},
+  journal={Scientific Data},
+  volume={13},
+  number={1},
+  pages={1671},
+  year={2026},
+  publisher={Nature Publishing Group UK, London}
+}
+```
+
